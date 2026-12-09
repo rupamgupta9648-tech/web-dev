@@ -4,9 +4,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+        button {
+            background-color: rgb(99, 12, 38);
+            color: white;
+            padding: 10px 20px;
+        }
+    </style>
 </head>
 <body>
-    <button onclick="alert('Hello JAVA SCRIPT')">Click Me
-  </button>
+    <button onclick="alert('Hello JAVA SCRIPT')">Click Me</button>
+    <button onclick="console.log('hello javascript')">print on console</button>
+     <h1 id="demo">Old Text</h1>
+    <script>
+        document.write("<h1>my name is Rupam</h1>");
+        document.getElementById("demo").innerHTML = "<h2>New Text</h2>";
+
+    </script>
+    
+
 </body>
 </html>
