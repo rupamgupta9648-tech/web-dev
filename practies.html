@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .heading{
+            text-align: center;
+            color: rgb(9, 9, 67);
+        }
+        .box{
+            width: 200px;
+            height: 200px;
+            background-color: rgb(9, 9, 67);
+            margin: auto;
+        }
+        button{
+            padding: 10px 20px;
+            margin: 10px;
+            border-radius: 5px;
+            border: none;
+            cursor: pointer;
+        }
+        .red{
+            background-color: red;
+            color:white;
+        }
+        .blue{
+            background-color: blue;
+            color:white;
+        }
+        .green{
+            background-color: green;
+            color:white;
+        }
+    </style>    
+</head>
+<body>
+    <i class="fi fi-sr-phone-call"></i>
+    <h1 class="heading">javascript color changer</h1>
+    <div class="box"></div>
+    <button class="red" onclick="document.getElementById('colorBox').style.backgroundColor = 'red' ">red</button>
+    <button class="blue" onclick="document.getElementById('colorBox').style.backgroundColor = 'blue'">blue</button> 
+    <button class="green" onclick="document.getElementById('colorBox').style.backgroundColor = 'green'">green</button>       
+    <script src="https://kit.fontawesome.com/c80458e813.js" crossorigin="anonymous"></script>
+</body>
+</html>
